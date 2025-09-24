@@ -8,7 +8,7 @@ export default function App() {
     <>
       <FancyText title text="Get Inspired App" />
       <InspirationGenerator>
-        <Copyright year={2024} />
+        <Copyright year={2025} />
       </InspirationGenerator>
     </>
   );
